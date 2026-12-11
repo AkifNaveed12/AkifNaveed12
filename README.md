@@ -1,248 +1,171 @@
 <div align="center">
 
-<!-- ANIMATED HEADER WAVE -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,30:1a1f35,60:1e3a5f,100:5b8bf7&height=200&section=header&text=Muhammad%20Akif%20Naveed&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20%C3%97%20AI%20Engineering%20%C3%97%20Intelligent%20Systems&descAlignY=58&descSize=16&descColor=8ab4f8&animation=fadeIn" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="Muhammad Akif Naveed — Software engineer building Python backends, full-stack apps, and applied AI systems">
+</picture>
 
-<!-- TYPING ANIMATION -->
-<a href="https://portfolio-muhammad-akif-naveed.vercel.app/" target="_blank">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=5B8BF7&center=true&vCenter=true&multiline=false&width=750&height=55&lines=Building+Intelligent+Systems+%F0%9F%A7%A0;AI+Engineering+%C3%97+NLP+%C3%97+Automation+%F0%9F%A4%96;Deep+Learning+%C3%97+Computer+Vision+%F0%9F%94%AC;Hackathons+%C3%97+Research+%C3%97+Open+Source+%F0%9F%9A%80;COMSATS+University+%E2%86%92+International+Exchange+%F0%9F%8C%8D" alt="Typing SVG" />
-</a>
+**Software Engineering student at COMSATS Wah · Building Python backends, full-stack apps, and applied AI systems.**
 
-<br/>
+<a href="https://portfolio-muhammad-akif-naveed.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/akif-naveed-malik30">LinkedIn</a> &nbsp;·&nbsp;
+<a href="mailto:hello.akifnaveed@gmail.com">Email</a> &nbsp;·&nbsp;
+<a href="https://github.com/AkifNaveed12?tab=repositories">Repositories</a>
 
-<!-- SOCIAL BADGES ROW -->
-<p align="center">
-  <a href="https://rankistan.dev">
-  <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Frankistan-summary-api.academics-ali.workers.dev%2Fapi%2Fbadge%2FAkifNaveed12&style=flat" alt="Rankistan rank badge">
-</a>
-  <a href="https://www.linkedin.com/in/akif-naveed-malik30" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://portfolio-muhammad-akif-naveed.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-5B8BF7?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="mailto:hello.akifnaveed@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/AkifNaveed12" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://wa.me/923010040014" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
-  </a>
-</p>
-
-<!-- PROFILE VIEWS COUNTER -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AkifNaveed12&style=for-the-badge&color=5b8bf7&label=PROFILE+VIEWS" />
-</p>
+<a href="https://rankistan.dev"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Frankistan-summary-api.academics-ali.workers.dev%2Fapi%2Fbadge%2FAkifNaveed12&style=flat" alt="Rankistan rank"></a>
 
 </div>
 
----
+I'm a Software Engineering student at COMSATS University Islamabad, Wah Campus, graduating in 2028. I build full-stack software and applied AI tools with Python, FastAPI, React, Flutter, and PostgreSQL, and I care about how AI fits into tools people actually use. I'm open to **software engineering and applied AI internships** and to **research collaborations**.
 
-## `$ whoami`
+<br>
 
-```python
-profile = {
-    "name"         : "Muhammad Akif Naveed",
-    "university"   : "COMSATS University Islamabad, Wah Campus",
-    "degree"       : "Bachelor of Software Engineering (BSE)",
-    "semester"     : "4th — Spring 2026",
-    "focus"        : ["AI Engineering", "Intelligent Systems", "NLP", "Deep Learning"],
-    "currently"    : "Building AI apps · Assisting in MRI Research · Competing in Hackathons",
-    "exchange_goal": "COMSATS–METU International Exchange Program 🌍",
-    "portfolio"    : "https://portfolio-muhammad-akif-naveed.vercel.app/",
-    "philosophy"   : "Don't just study software. Engineer intelligence.",
-}
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-building-dark.svg">
+  <img src="assets/h-building-light.svg" width="100%" alt="What I'm building">
+</picture>
 
-> I'm a Software Engineering student who goes far beyond coursework — building AI-powered systems, competing in national hackathons, assisting in deep learning research, and continuously exploring intelligent automation, NLP, and computer vision.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/kairon-dark.svg">
+  <img src="assets/kairon-light.svg" width="100%" alt="Kairon demo: a missed Friday FastAPI session is moved into a free Saturday gap while classes and work stay fixed">
+</picture>
 
----
+**[Kairon](https://getkairon.vercel.app/)** is a mobile app that helps people make a weekly plan and adjust it when life gets in the way.
 
-## 🧠 Technical Stack
+Say you set aside 10 hours a week to learn FastAPI and miss Friday's session. Kairon looks for usable gaps in the rest of your week and suggests where to make up the time, without moving your classes, work, or other commitments. It can take in schedules from Excel, PDFs, images, or voice.
+
+Built with **Flutter** and **Python**. Right now I'm making timetable imports faster on Android. &nbsp;→ **[getkairon.vercel.app](https://getkairon.vercel.app/)**
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-projects-dark.svg">
+  <img src="assets/h-projects-light.svg" width="100%" alt="Selected projects">
+</picture>
+
+### AlgoVision
+<sub>EDTECH &nbsp;·&nbsp; AI TUTOR &nbsp;·&nbsp; FASTAPI &nbsp;·&nbsp; POSTGRESQL</sub>
+
+I led a three-person team building a platform where students step through algorithms, practice coding, and ask an AI tutor for help. I designed the FastAPI/PostgreSQL backend and schema and integrated the AI tutor. The team shipped seven visualizers and a five-language compiler, and the backend handled 33 requests/sec in a free-tier load test.
+
+**[Code](https://github.com/AkifNaveed12/AlgoVision--AI-Powered-Data-Structures-Learning-and-Analysis-System)** &nbsp;·&nbsp; **[Live demo](https://algo-vision-ai-powered-data-structu.vercel.app/)**
+
+### Rollcall
+<sub>ATTENDANCE &nbsp;·&nbsp; MULTI-TENANT &nbsp;·&nbsp; FULL-STACK</sub>
+
+An attendance system with separate workspaces for schools and offices, a shared check-in kiosk, and dashboards where admins can correct records and export attendance to CSV.
+
+**[Code](https://github.com/AkifNaveed12/face-recognition-attendance-system)** &nbsp;·&nbsp; **[Live demo](https://face-recognition-attendance-system-jet.vercel.app/)**
+
+### Financeify
+<sub>HACKDAY UETT 2026 &nbsp;·&nbsp; FINTECH &nbsp;·&nbsp; ANOMALY DETECTION</sub>
+
+At HackDay UETT 2026, we built an invoice-review prototype that combines rule checks with Isolation Forest to flag records worth a closer look. The sample report shows exactly where a reviewer should look.
+
+**[Sample report](https://hisaab-guard-web.vercel.app/sample-report)**
+
+### DataVault
+<sub>RUNNER-UP, HACKDATA V2 &nbsp;·&nbsp; SYNTHETIC DATA &nbsp;·&nbsp; BACKEND</sub>
+
+A tool for generating synthetic test data that preserves relationships between tables. I worked on the backend and export flow.
+
+**[Code](https://github.com/AkifNaveed12/Schema-aware-synthetic-data-platform)** &nbsp;·&nbsp; **[Live demo](https://datavaultplatform.vercel.app/)**
+
+### NOVA AI
+<sub>VOICE ASSISTANT &nbsp;·&nbsp; NLP &nbsp;·&nbsp; PYTHON</sub>
+
+A team-built voice assistant. I built the Python wake-word engine, NLP intent routing, and the desktop interface.
+
+**[Code](https://github.com/AkifNaveed12/NOVA-AI)** &nbsp;·&nbsp; **[Contributions](https://github.com/AkifNaveed12/NOVA-AI#-contributors--contributions)**
+
+<details>
+<summary><b>More projects</b></summary>
+<br>
+
+- **Evidentia.pk**: AI-powered digital evidence sealing and analysis platform, built for HEC GenAI Cohort 2. [Code](https://github.com/AkifNaveed12/Evidentia.pk) · [Live](https://evidentiapkgit-cf5fzsjj22b6f36j5u5c2f.streamlit.app/)
+- **CDSIAS**: every core data structure implemented from scratch in C++ (no STL), with a Qt GUI and analytics. [Code](https://github.com/AkifNaveed12/complete-data-structures-implementation-analysis-system)
+- **Waris Nama AI**: 4th place at HackData V1. [Code](https://github.com/Alyan-khattak/WarisNama_Ai) · [Live](https://warisnama-ai-frontend.vercel.app/)
+- **Hit & Check**: simulates brute-force and dictionary attacks and writes AI security reports. [Code](https://github.com/AkifNaveed12/hit-and-check)
+- **CureOne**: healthcare management system with pharmacy, appointments, and billing (Java, Swing, MySQL). [Code](https://github.com/AkifNaveed12/CureOne---Unified_Healthcare_Management_System.)
+- **Network CMD Panel**: command-line panel controlled over TCP sockets. [Code](https://github.com/hamzaali-712/Network-Controlled-Custom-CMD-Panel-Using-TCP-Sockets)
+- **ML & data**: [Credit card fraud detection](https://github.com/AkifNaveed12/credit-card-fraud-detection) · [Customer churn prediction](https://github.com/AkifNaveed12/customer-churn-pridiction-system) · [Animal vs human recognition](https://github.com/AkifNaveed12/Animal-vs-Human-Face-Recognition-System) · [Netflix EDA](https://github.com/AkifNaveed12/netflix-content-strategy-eda) · [E-commerce BI](https://github.com/AkifNaveed12/Excel-Ecommerce-BI-Project)
+
+</details>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-semester-dark.svg">
+  <img src="assets/h-semester-light.svg" width="100%" alt="This semester">
+</picture>
+
+- **Building [Kairon](https://getkairon.vercel.app/)**, my Flutter/Python weekly planner.
+- **HackDay UETT 2026**: built **Financeify**, an invoice-review prototype that pairs rule checks with anomaly detection.
+- **HackData V2, runner-up** with **DataVault**, a schema-aware synthetic data platform.
+- Kept shipping **AlgoVision** and **Rollcall**, and took part in several more hackathons.
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-research-dark.svg">
+  <img src="assets/h-research-light.svg" width="100%" alt="Research">
+</picture>
+
+I'm research-focused and want to keep publishing alongside building.
+
+- **Brain tumor classification from MRI scans**: co-authored paper, under review at *Neuroscience*. I trained and evaluated the deep learning models (CNN, ResNet50, EfficientNet).
+- **Second paper**: in progress.
+
+> **Open to research.** If you're working on applied AI and need someone who can train, evaluate, and ship models, [get in touch](mailto:hello.akifnaveed@gmail.com).
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-experience-dark.svg">
+  <img src="assets/h-experience-light.svg" width="100%" alt="Experience">
+</picture>
+
+- **Co-Founder, [Looponics](https://looponics.tech/)**: a technology agency building web apps, mobile apps, and AI systems.
+- **Software Engineering Intern, Lain Dain**: implemented Node.js/Express API routes and a React transcription interface for the Rahi voice assistant. [API commit](https://github.com/laindaininterns/laindaindev/commit/aa15535a17a8d898391b9f07b548a1d96b79f657) · [React commit](https://github.com/laindaininterns/laindaindev/commit/d27b3279504f4780d752a5baf715ec31a13b90ed)
+- **Freelance Web Developer, WovenEarth**: freelance web development.
+- **AI & Data Science Co-Lead, GDG on Campus COMSATS Wah**: ran a Python-to-AI bootcamp for students.
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-stack-dark.svg">
+  <img src="assets/h-stack-light.svg" width="100%" alt="Stack">
+</picture>
 
 <div align="center">
 
-**Languages**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,postgres,fastapi,react,nodejs,express,docker&theme=dark">
+  <img src="https://skillicons.dev/icons?i=py,ts,postgres,fastapi,react,nodejs,express,docker&theme=light" alt="Python, TypeScript, PostgreSQL, FastAPI, React, Node.js, Express, Docker">
+</picture>
+<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter,dart,opencv,sklearn,tensorflow,git&theme=dark">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,opencv,sklearn,tensorflow,git&theme=light" alt="Flutter, Dart, OpenCV, scikit-learn, TensorFlow, Git">
+</picture>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-**AI / ML / Deep Learning**
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-
-**Frameworks & Tools**
-
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Qt](https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-
-**APIs & Integrations**
-
-![Groq](https://img.shields.io/badge/Groq_API-FF6600?style=for-the-badge&logo=lightning&logoColor=white)
-![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
+<sub>Python · TypeScript · SQL · FastAPI · React · Node.js/Express · PostgreSQL · Docker · Flutter · OpenCV · scikit-learn · TensorFlow</sub>
 
 </div>
 
----
+<br>
 
-## 🚀 Featured Projects
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-activity-dark.svg">
+  <img src="assets/h-activity-light.svg" width="100%" alt="Activity">
+</picture>
 
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AkifNaveed12/AkifNaveed12/output/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/AkifNaveed12/AkifNaveed12/output/github-snake.svg" width="100%" alt="Contribution graph being eaten by a snake">
+</picture>
 
-| # | Project | Domain | Stack | Links |
-|---|---------|--------|-------|-------|
-| 🧠 | **NOVA AI** — Voice-controlled intelligent assistant with NLP intent recognition, gesture control & automation | AI · NLP · HCI | Python · NLP · Voice | [GitHub](https://github.com/AkifNaveed12/NOVA-AI) |
-| ⚖️ | **Evidentia.pk** — AI-powered digital evidence sealing & analysis platform *(HEC GenAI Cohort 2 Hackathon)* | Legal-Tech · AI | Python · Streamlit · Groq · Supabase | [GitHub](https://github.com/AkifNaveed12/Evidentia.pk) · [Live ↗](https://evidentiapkgit-cf5fzsjj22b6f36j5u5c2f.streamlit.app/) |
-| 🏆 | **Waris Nama AI** — AI-assisted platform, **4th Place @ HackData V1** | Hackathon · AI | AI Integration · Vercel | [GitHub](https://github.com/Alyan-khattak/WarisNama_Ai) · [Live ↗](https://warisnama-ai-frontend.vercel.app/) |
-| 🏥 | **CureOne** — Unified healthcare management system with pharmacy, appointments & billing | Systems · Healthcare | Java · Swing · MySQL · OOP | [GitHub](https://github.com/AkifNaveed12/CureOne---Unified_Healthcare_Management_System.) |
-| 📊 | **AlgoVision** — AI-powered data structures learning & visualization system | EdTech · AI | Python · Web Stack | [GitHub](https://github.com/AkifNaveed12/AlgoVision--AI-Powered-Data-Structures-Learning-and-Analysis-System) |
-| 🔬 | **CDSIAS** — C++ Desktop app implementing ALL data structures from scratch (no STL) with Qt GUI & analytics | Systems · C++ | C++ · Qt · SQLite | [GitHub](https://github.com/AkifNaveed12/complete-data-structures-implementation-analysis-system) |
-| 🔐 | **Hit & Check** — Cybersecurity app simulating brute-force/dictionary attacks with AI security reports | Cybersecurity · AI | Python · Streamlit · Groq LLM | [GitHub](https://github.com/AkifNaveed12/hit-and-check) |
-| 🌐 | **Network CMD Panel** — TCP socket-based network-controlled command-line panel | Networking | Python · TCP · Tkinter | [GitHub](https://github.com/hamzaali-712/Network-Controlled-Custom-CMD-Panel-Using-TCP-Sockets) |
-| 🤖 | **Credit Card Fraud Detection** — ML-based fraud classification system | ML · Finance | Python · Scikit-Learn | [GitHub](https://github.com/AkifNaveed12/credit-card-fraud-detection) |
-| 👁️ | **Face Recognition Attendance** — Automated attendance via facial recognition | CV · Automation | Python · OpenCV | [GitHub](https://github.com/AkifNaveed12/face-recognition-attendance-system) |
-| 🐾 | **Animal vs Human Recognition** — Image classification system | Computer Vision | Python · Deep Learning | [GitHub](https://github.com/AkifNaveed12/Animal-vs-Human-Face-Recognition-System) |
-| 📉 | **Customer Churn Prediction** — ML-based churn classification | ML · Analytics | Python · Scikit-Learn | [GitHub](https://github.com/AkifNaveed12/customer-churn-pridiction-system) |
-| 🎬 | **Netflix EDA Case Study** — Content strategy analysis | Data Analytics | Python · Pandas · Matplotlib | [GitHub](https://github.com/AkifNaveed12/netflix-content-strategy-eda) |
-| 📦 | **Ecommerce BI Project** — Business intelligence dashboard | BI · Analytics | Excel · Data Modeling | [GitHub](https://github.com/AkifNaveed12/Excel-Ecommerce-BI-Project) |
-
-</div>
-
----
-
-## 🔬 Active Research
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=2800&pause=1200&color=8B5CF6&center=true&vCenter=true&multiline=false&width=780&height=40&lines=%F0%9F%A7%AC+Brain+Tumor+Classification+%E2%80%94+Deep+Learning+%26+Ensemble+Learning+on+MRI+Images;%F0%9F%9F%A2+Status%3A+Ongoing+%C2%B7+Role%3A+Research+Assistant;%F0%9F%A7%A0+Architectures%3A+CNN+%C2%B7+ResNet50+%C2%B7+EfficientNet+%C2%B7+CBAM+Attention;%F0%9F%94%AC+Techniques%3A+Transfer+Learning+%C2%B7+Ensemble+Learning+%C2%B7+Medical+Imaging;%F0%9F%8E%AF+Goal%3A+Higher+accuracy+%26+validation+stability+vs+single-model+approaches;%F0%9F%91%A4+Supervisor%3A+Mr.+Hassan+Butt+%E2%80%94+COMSATS+Wah+%26+HI-TECH+University" alt="Research Typing" />
-
-<br/>
-
-| Field | Detail |
-|-------|--------|
-| 📌 **Title** | Brain Tumor Classification Using Deep Learning & Ensemble Learning on MRI Images |
-| 🟢 **Status** | Ongoing |
-| 👤 **Role** | Research Assistant |
-| 👨‍🏫 **Supervisor** | Mr. Hassan Butt — COMSATS Wah & HI-TECH University Islamabad |
-| 🧠 **Architectures** | CNN · ResNet50 · EfficientNet · CBAM Attention Mechanisms |
-| 🔬 **Techniques** | Transfer Learning · Ensemble Learning · Medical Image Augmentation |
-| 🎯 **Goal** | Higher classification accuracy + improved validation stability vs single-model approaches |
-
-</div>
-
----
-
-## 🏆 Achievements & Competitions
-
-<div align="center">
-
-| 🥇 | Achievement | Event |
-|----|-------------|-------|
-| 🏆 | **4th Position** — Waris Nama AI | HackData V1 Hackathon |
-| ⭐ | **Best Student Award** — Data Science & AI Club | GDG On Campus · COMSATS Wah · Fall 2025 |
-| ⚡ | **14th Position** — Speed Coding Competition | Tech Fest 2026 · COMSATS University |
-| 🎓 | **AI Engineering Program** (6 Months) | PNY Trainings |
-| 🏛️ | **HEC GenAI Cohort 2** — Completed | Higher Education Commission Pakistan |
-| 🌍 | **Student Ambassador** — ROBOFEIST | HI-TECH University Islamabad |
-| 📣 | **Student Ambassador** — CODEX 3.0 | NUML University Mianwali |
-| 🎪 | **Event Organizer** — Visio Spark 2025 | COMSATS University Islamabad, Wah |
-
-</div>
-
----
-
-## 📈 Semester-by-Semester Growth
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=1000&color=5B8BF7&center=true&vCenter=true&multiline=false&width=780&height=40&lines=%F0%9F%93%98+S1+%5BFall+2024%5D+%E2%94%80%E2%94%80+C%2B%2B+%C2%B7+Problem+Solving+%C2%B7+Financial+Management+System;%F0%9F%93%97+S2+%5BSpring+2025%5D+%E2%94%80%E2%94%80+Applied+Programming+%C2%B7+Modular+Systems;%F0%9F%93%99+S3+%5BFall+2025%5D+%E2%94%80%E2%94%80+OOP+%C2%B7+Databases+%C2%B7+Networking+%C2%B7+CureOne+%C2%B7+TCP+Sockets;%F0%9F%93%95+S4+%5BSpring+2026%5D+%E2%94%80%E2%94%80+AI+Engineering+%C2%B7+Deep+Learning+%C2%B7+Hackathons;%F0%9F%9A%80+Now%3A+NOVA+AI+%C2%B7+Evidentia.pk+%C2%B7+AlgoVision+%C2%B7+CDSIAS+%C2%B7+MRI+Research" alt="Semester Growth Typing" />
-
-</div>
-
-<br/>
-
-| Semester | Period | Core Focus | Key Projects |
-|----------|--------|------------|--------------|
-| **S1** | Fall 2024 | C++ · Problem Solving · System Design Basics | Financial Management System (Tax, Asset Prediction) |
-| **S2** | Spring 2025 | Applied Programming · Structured Development | Modular systems · Independent AI exploration begins |
-| **S3** | Fall 2025 | OOP · Databases · Computer Networking | CureOne (Java + MySQL + Swing) · Network CMD Panel (TCP Sockets) · PNY AI Engineering enrolled |
-| **S4** ⚡ | Spring 2026 | AI Engineering · Cybersecurity · Advanced Data Structures | NOVA AI · Evidentia.pk · AlgoVision · CDSIAS · Hit & Check · HEC GenAI Cohort 2 · HackData V1 · MRI Research |
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=AkifNaveed12&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=5b8bf7&icon_color=5b8bf7&text_color=c9d1d9" />
-&nbsp;&nbsp;
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AkifNaveed12&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=5b8bf7&text_color=c9d1d9&langs_count=8" />
-
-</div>
-
-<div align="center">
-
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=AkifNaveed12&theme=tokyonight&hide_border=true&background=0d1117&ring=5b8bf7&fire=5b8bf7&currStreakLabel=5b8bf7" />
-
-</div>
-
-<div align="center">
-
-<img width="70%" src="https://github-readme-activity-graph.vercel.app/graph?username=AkifNaveed12&theme=tokyo-night&bg_color=0d1117&color=5b8bf7&line=5b8bf7&point=ffffff&hide_border=true" />
-
-</div>
-
----
-
-## 🌐 Connect & Collaborate
-
-<div align="center">
-
-> *Open to research collaborations · Exchange program opportunities · AI project discussions · Technical communities*
-
-<br/>
-
-<a href="https://portfolio-muhammad-akif-naveed.vercel.app/" target="_blank">
-  <img src="https://img.shields.io/badge/🌐_Portfolio_Website-5B8BF7?style=for-the-badge&logoColor=white" />
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/akif-naveed-malik30" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-&nbsp;
-<a href="mailto:hello.akifnaveed@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-&nbsp;
-<a href="https://wa.me/923010040014" target="_blank">
-  <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
-</a>
-
-</div>
-
----
-
-<!-- ANIMATED FOOTER WAVE -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:5b8bf7,50:1e3a5f,100:0d1117&height=120&section=footer&text=Don't+just+study+software.+Engineer+intelligence.&fontSize=14&fontColor=8ab4f8&fontAlignY=65&animation=fadeIn" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <img src="assets/footer-light.svg" width="100%" alt="Don't just study software. Engineer intelligence.">
+</picture>
