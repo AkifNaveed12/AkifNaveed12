@@ -79,8 +79,8 @@ def hero(t, avatar_b64):
   @keyframes breathe {{ 0%,100% {{ opacity: .25; }} 50% {{ opacity: .5; }} }}
   .ch {{ animation: type .01s steps(1) both; }}
   @keyframes type {{ from {{ fill-opacity: 0; }} to {{ fill-opacity: 1; }} }}
-  .cur {{ animation: blink 1s steps(1) infinite; }}
-  @keyframes blink {{ 50% {{ fill-opacity: 0; }} }}
+  .cur {{ animation: blink 1s steps(1) infinite backwards; }}
+  @keyframes blink {{ 0%,49% {{ fill-opacity: 0; }} 50%,100% {{ fill-opacity: 1; }} }}
 """
     lines, sigs = [], []
     for k, (i, j) in enumerate(edges()):
@@ -121,7 +121,7 @@ def hero(t, avatar_b64):
   <text class="fade" x="372" y="118" font-family="{MONO}" font-size="16" letter-spacing="1.5" fill="{t["a1"]}">SOFTWARE ENGINEER · APPLIED AI · RESEARCH</text>
   <text class="fade" style="animation-delay:.15s" x="370" y="186" font-family="{SANS}" font-size="56" font-weight="700" letter-spacing="-1" fill="{t["text"]}">Muhammad Akif Naveed</text>
   <text class="fade" style="animation-delay:.3s" x="372" y="236" font-family="{SANS}" font-size="25" font-weight="600" fill="url(#g)">Python backends · full-stack apps · applied AI systems</text>
-  <text x="372" y="296" font-family="{MONO}" font-size="18" fill="{t["muted"]}">{chars}<tspan class="cur" fill="{t["cyan"]}"> ▌</tspan></text>
+  <text x="372" y="296" font-family="{MONO}" font-size="18" fill="{t["muted"]}">{chars}<tspan class="cur" fill="{t["cyan"]}" style="animation-delay:{1.2 + len(typed) * .045:.2f}s"> ▌</tspan></text>
   <g class="fade" style="animation-delay:.5s">{c1}{c2}</g>
   <rect x=".75" y=".75" width="{W - 1.5}" height="{H - 1.5}" rx="23.5" fill="none" stroke="{t["line"]}" stroke-width="1.5"/>
 </g>"""

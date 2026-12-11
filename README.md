@@ -140,13 +140,8 @@ I'm research-focused and want to keep publishing alongside building.
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,postgres,fastapi,react,nodejs,express,docker&theme=dark">
-  <img src="https://skillicons.dev/icons?i=py,ts,postgres,fastapi,react,nodejs,express,docker&theme=light" alt="Python, TypeScript, PostgreSQL, FastAPI, React, Node.js, Express, Docker">
-</picture>
-<br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter,dart,opencv,sklearn,tensorflow,git&theme=dark">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,opencv,sklearn,tensorflow,git&theme=light" alt="Flutter, Dart, OpenCV, scikit-learn, TensorFlow, Git">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" width="460" alt="Python, TypeScript, PostgreSQL, FastAPI, React, Node.js, Express, Flutter, Dart, Docker, OpenCV, scikit-learn, TensorFlow, Git">
 </picture>
 
 <sub>Python · TypeScript · SQL · FastAPI · React · Node.js/Express · PostgreSQL · Docker · Flutter · OpenCV · scikit-learn · TensorFlow</sub>
